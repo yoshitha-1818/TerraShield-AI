@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ts-bg-grad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAF4FC" />
+      <stop offset="55%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E8F4EC" />
+    </linearGradient>
+    <linearGradient id="ts-ring-grad" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563A6" />
+      <stop offset="50%" stop-color="#174A73" />
+      <stop offset="100%" stop-color="#276749" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M32 5L54 13.5V30.5C54 44.2 44.5 54.6 32 59C19.5 54.6 10 44.2 10 30.5V13.5L32 5Z"
+    fill="url(#ts-bg-grad)"
+    stroke="url(#ts-ring-grad)"
+    stroke-width="2.75"
+    stroke-linejoin="round"
+  />
+  <circle cx="32" cy="31" r="11.5" stroke="#2563A6" stroke-width="1.8" fill="#EAF4FC" />
+  <ellipse cx="32" cy="31" rx="5.2" ry="11.5" stroke="#35A879" stroke-width="1.4" />
+  <path d="M21 31H43" stroke="#174A73" stroke-opacity="0.55" stroke-width="1.25" />
+  <ellipse
+    cx="32"
+    cy="31"
+    rx="18"
+    ry="6.6"
+    transform="rotate(-28 32 31)"
+    stroke="#2563A6"
+    stroke-width="1.75"
+    stroke-dasharray="3 2"
+  />
+  <circle cx="46.5" cy="22.8" r="2.8" fill="#35A879" />
+  <path d="M46.5 17.5C49.4 17.5 51.8 19.8 51.8 22.8" stroke="#2563A6" stroke-width="1.4" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,62 @@
+{
+  "checkpoint": "checkpoints/dual_head_siamese_best.pth",
+  "checkpoint_epoch": 31,
+  "checkpoint_holdout_best_score": 0.688,
+  "test_tiles_evaluated": 933,
+  "standard_threshold_0_50": {
+    "loc_f1": 0.7588,
+    "loc_iou": 0.6113,
+    "damage_macro_f1": 0.6556,
+    "damage_miou": 0.502,
+    "xview2_score": 0.6866
+  },
+  "tta_calibrated_threshold_0_35": {
+    "loc_f1": 0.7652,
+    "loc_iou": 0.6197,
+    "damage_macro_f1": 0.6624,
+    "damage_miou": 0.5097,
+    "xview2_score": 0.6932,
+    "classes": {
+      "background": {
+        "iou": 0.9804,
+        "f1": 0.9901,
+        "precision": 0.9915,
+        "recall": 0.9887,
+        "actual_pixels": 920426496,
+        "pred_pixels": 917811250
+      },
+      "no-damage": {
+        "iou": 0.6881,
+        "f1": 0.8153,
+        "precision": 0.7935,
+        "recall": 0.8383,
+        "actual_pixels": 43877392,
+        "pred_pixels": 46350969
+      },
+      "minor-damage": {
+        "iou": 0.2877,
+        "f1": 0.4468,
+        "precision": 0.4223,
+        "recall": 0.4744,
+        "actual_pixels": 4748597,
+        "pred_pixels": 5333455
+      },
+      "major-damage": {
+        "iou": 0.5038,
+        "f1": 0.6701,
+        "precision": 0.6939,
+        "recall": 0.6478,
+        "actual_pixels": 5531286,
+        "pred_pixels": 5164493
+      },
+      "destroyed": {
+        "iou": 0.5592,
+        "f1": 0.7173,
+        "precision": 0.7264,
+        "recall": 0.7083,
+        "actual_pixels": 3070492,
+        "pred_pixels": 2994096
+      }
+    }
+  }
+}

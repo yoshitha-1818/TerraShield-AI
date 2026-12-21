@@ -1,0 +1,116 @@
+{
+  "per_class_metrics": [
+    {
+      "Class": "background",
+      "Accuracy": 0.9818,
+      "Precision": 0.9921,
+      "Recall / Sensitivity": 0.9884,
+      "Specificity": 0.8741,
+      "F1-Score": 0.9903,
+      "Error Rate": 0.0182,
+      "Support": 920426496
+    },
+    {
+      "Class": "no-damage",
+      "Accuracy": 0.9831,
+      "Precision": 0.7967,
+      "Recall / Sensitivity": 0.8382,
+      "Specificity": 0.99,
+      "F1-Score": 0.8169,
+      "Error Rate": 0.0169,
+      "Support": 43877392
+    },
+    {
+      "Class": "minor-damage",
+      "Accuracy": 0.9946,
+      "Precision": 0.4493,
+      "Recall / Sensitivity": 0.5175,
+      "Specificity": 0.9969,
+      "F1-Score": 0.481,
+      "Error Rate": 0.0054,
+      "Support": 4748597
+    },
+    {
+      "Class": "major-damage",
+      "Accuracy": 0.9961,
+      "Precision": 0.6499,
+      "Recall / Sensitivity": 0.6862,
+      "Specificity": 0.9979,
+      "F1-Score": 0.6676,
+      "Error Rate": 0.0039,
+      "Support": 5531286
+    },
+    {
+      "Class": "destroyed",
+      "Accuracy": 0.9982,
+      "Precision": 0.7083,
+      "Recall / Sensitivity": 0.734,
+      "Specificity": 0.999,
+      "F1-Score": 0.7209,
+      "Error Rate": 0.0018,
+      "Support": 3070492
+    }
+  ],
+  "multiclass_summary": [
+    {
+      "Metric Group": "Overall (5-Class)",
+      "Precision": 0.9769,
+      "Recall / Sensitivity": 0.9769,
+      "Specificity": 0.9942,
+      "F1-Score": 0.9769,
+      "Accuracy / Top-1": 0.9769,
+      "Error Rate": 0.0231,
+      "Top-5 Accuracy": 1.0
+    },
+    {
+      "Metric Group": "Macro Avg (5-Class)",
+      "Precision": 0.7193,
+      "Recall / Sensitivity": 0.7529,
+      "Specificity": 0.9716,
+      "F1-Score": 0.7353,
+      "Accuracy / Top-1": "-",
+      "Error Rate": "-",
+      "Top-5 Accuracy": 1.0
+    },
+    {
+      "Metric Group": "Macro Avg (4-Damage)",
+      "Precision": 0.6511,
+      "Recall / Sensitivity": 0.694,
+      "Specificity": 0.9959,
+      "F1-Score": 0.6716,
+      "Accuracy / Top-1": 0.7913,
+      "Error Rate": 0.2087,
+      "Top-5 Accuracy": "-"
+    },
+    {
+      "Metric Group": "Micro Avg (5-Class)",
+      "Precision": 0.9769,
+      "Recall / Sensitivity": 0.9769,
+      "Specificity": 0.9942,
+      "F1-Score": 0.9769,
+      "Accuracy / Top-1": 0.9769,
+      "Error Rate": 0.0231,
+      "Top-5 Accuracy": 1.0
+    },
+    {
+      "Metric Group": "Weighted Avg (5-Class)",
+      "Precision": 0.9779,
+      "Recall / Sensitivity": 0.9769,
+      "Specificity": 0.8809,
+      "F1-Score": 0.9774,
+      "Accuracy / Top-1": 0.9769,
+      "Error Rate": 0.0231,
+      "Top-5 Accuracy": 1.0
+    },
+    {
+      "Metric Group": "Weighted Avg (4-Damage)",
+      "Precision": 0.749,
+      "Recall / Sensitivity": 0.7913,
+      "Specificity": 0.9918,
+      "F1-Score": 0.7695,
+      "Accuracy / Top-1": 0.7913,
+      "Error Rate": 0.2087,
+      "Top-5 Accuracy": "-"
+    }
+  ]
+}

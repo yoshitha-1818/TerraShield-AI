@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ts-blue: #2563A6;
+  --color-ts-ocean: #174A73;
+  --color-ts-sky: #69AEE8;
+  --color-ts-soft-blue: #EAF4FC;
+  --color-ts-pale-blue: #F3F8FD;
+
+  --color-ts-forest: #276749;
+  --color-ts-emerald: #35A879;
+  --color-ts-sage: #8BBFA5;
+  --color-ts-soft-mint: #E8F4EC;
+  --color-ts-pale-green: #F2F8F3;
+
+  --color-ts-bg: #F6F8F7;
+  --color-ts-card: #FFFFFF;
+  --color-ts-cement: #AEB8B5;
+  --color-ts-concrete: #E9EEEC;
+  --color-ts-text: #263A36;
+  --color-ts-muted: #718078;
+  --color-ts-border: #DFE7E3;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    font-family: var(--font-sans);
+    background-color: #F6F8F7;
+    color: #263A36;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #F6F8F7;
+    color: #263A36;
+    background-image:
+      radial-gradient(ellipse 75% 42% at 12% -5%, rgba(234, 244, 252, 0.92), transparent 65%),
+      radial-gradient(ellipse 68% 42% at 88% 0%, rgba(232, 244, 236, 0.9), transparent 62%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: #174A73;
+    letter-spacing: -0.02em;
+  }
+
+  code {
+    font-family: var(--font-mono);
+    background-color: #EAF4FC;
+    color: #174A73;
+    padding: 0.1rem 0.35rem;
+    border-radius: 0.375rem;
+    font-size: 0.875em;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #E9EEEC;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #AEB8B5;
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #718078;
+  }
+}
+
+/* Balanced Blue + Green range slider */
+input[type="range"].ts-slider {
+  --slider-track-size: 6px;
+  --slider-thumb-size: 18px;
+  --slider-track-color: #DFE7E3;
+  --slider-fill-color: #2563A6;
+  --slider-thumb-color: #276749;
+  --slider-progress: 35%;
+  appearance: none;
+  width: 100%;
+  height: 32px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].ts-slider:focus-visible {
+  outline: 2px solid #2563A6;
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+input[type="range"].ts-slider::-webkit-slider-runnable-track {
+  height: var(--slider-track-size);
+  border-radius: 999px;
+  background: linear-gradient(
+    to right,
+    #2563A6 0%,
+    #35A879 var(--slider-progress),
+    var(--slider-track-color) var(--slider-progress)
+  );
+}
+
+input[type="range"].ts-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: var(--slider-thumb-size);
+  height: var(--slider-thumb-size);
+  margin-top: calc((var(--slider-track-size) - var(--slider-thumb-size)) / 2);
+  border-radius: 999px;
+  border: 2px solid #FFFFFF;
+  background: #2563A6;
+  box-shadow: 0 2px 6px rgba(23, 74, 115, 0.35);
+}
+
+input[type="range"].ts-slider::-moz-range-track {
+  height: var(--slider-track-size);
+  border-radius: 999px;
+  background: var(--slider-track-color);
+}
+
+input[type="range"].ts-slider::-moz-range-progress {
+  height: var(--slider-track-size);
+  border-radius: 999px;
+  background: linear-gradient(to right, #2563A6, #35A879);
+}
+
+input[type="range"].ts-slider::-moz-range-thumb {
+  width: var(--slider-thumb-size);
+  height: var(--slider-thumb-size);
+  border-radius: 999px;
+  border: 2px solid #FFFFFF;
+  background: #2563A6;
+}
+
+/* Light Leaflet map shell */
+.leaflet-container {
+  background: #E9EEEC !important;
+  font-family: var(--font-sans) !important;
+}
+.leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.92) !important;
+  color: #718078 !important;
+  font-size: 10px !important;
+  border-top-left-radius: 6px;
+}
+.leaflet-control-attribution a {
+  color: #2563A6 !important;
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #FFFFFF !important;
+  color: #263A36 !important;
+  border: 1px solid #DFE7E3;
+  box-shadow: 0 8px 24px rgba(23, 74, 115, 0.14) !important;
+}

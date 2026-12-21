@@ -1,0 +1,1 @@
+Place dual_head_siamese_best.pth and dual_head_efficientnet_b2_best.pth in this folder. Do not commit private/large weights to source control.\n
